@@ -1,4 +1,3 @@
-# User Manual
 
 The Allegro Tab Converter is a software that allows the user to input a .txt or a simple text containing a guitar, bass, or drum tablature for a song and produces a .mxl file. This file can be used for sharing sheet music files between applications, and for archiving sheet music files for use in the future. You can count on MXL files being readable and usable by a wide range of music notation applications, now and in the future. MXL complements the native file formats used by Finale and other programs, which are designed for rapid, interactive use. Just as MP3 files have become synonymous with sharing recorded music, MXL files have become the standard for sharing interactive sheet music. With MXL you can create music in one program and share your results – back and forth – with people using other programs. Currently, it is only accessible via desktop computers.
 
