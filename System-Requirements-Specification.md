@@ -53,8 +53,6 @@ The development of this software is dedicated to everyone in the music community
 
 The Allegro Tab Converter will be able to convert a guitar and bass text tablature into a MXL format. The application should be able to accept a tablature from the user if they use the interface’s “browse” button and provide it from their file directory or they can copy and paste the tablature directly into the interface’s textbox. As of this version, the app’s feature only supports guitar and bass tablatures that contain regular notes. Any of the techniques below will not be recognized:
 
-* h = hammer-on.
-* p = pull-off.
 * b = bend.
 * / = slide up.
 * \ = slide down.
