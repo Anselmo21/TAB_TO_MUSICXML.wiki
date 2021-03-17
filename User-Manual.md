@@ -27,7 +27,7 @@ Before we get started, make sure your device is compatible with this application
 
 ### The Application
 
-This desktop application is user friendly and very simple to use. It consists of three buttons, each having a specific function. Please note that the application does not store any data provided, and it cannot access any file other than the one provided by you. Using it will not corrupt any file in your system. The downloaded file will not contain any virus of any sort, and it will not corrupt your system. It also does not contain any element that might affect your eyesight. The application currently supports guitar tablatures.
+This desktop application is user friendly and very simple to use. It consists of three buttons, each having a specific function. Please note that the application does not store any data provided, and it cannot access any file other than the one provided by you. Using it will not corrupt any file in your system. The downloaded file will not contain any virus of any sort, and it will not corrupt your system. It also does not contain any element that might affect your eyesight. The application currently supports guitar and bass tablatures only.
 
 ![image](https://user-images.githubusercontent.com/48979024/109775434-81240400-7bcf-11eb-8984-16d1e81f239b.png)
 
