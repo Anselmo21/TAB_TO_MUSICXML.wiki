@@ -65,7 +65,9 @@ After you save your file in your device, it gives you a confirmation alert telli
 
 You will also be asked if you would like to save the file before you close the application. This feature was implemented in case you paste a text tablature on the text box, make changes, and forget to save it to your computer.
 
-![[Pasted image 20210317200714.png]]
+![image](https://user-images.githubusercontent.com/48979024/111554370-9a46bc00-875c-11eb-9d88-9d7cda49c7ed.png)
+
+If you click on yes, it opens up the file explorer and asks for the location in which you would like to save the file. If you click on no, it closes the application. If you click on cancel, it cancels the operation and the application stays open.
 
 ## Using Allegro Tab Converter
 
