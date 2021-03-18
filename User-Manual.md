@@ -63,6 +63,10 @@ After you save your file in your device, it gives you a confirmation alert telli
 
 ![image](https://user-images.githubusercontent.com/48979024/109776264-64d49700-7bd0-11eb-8d35-a6c1f64ab8d1.png)
 
+You will also be asked if you would like to save the file before you close the application. This feature was implemented in case you paste a text tablature on the text box, make changes, and forget to save it to your computer.
+
+![[Pasted image 20210317200714.png]]
+
 ## Using Allegro Tab Converter
 
 ### Importing the project
