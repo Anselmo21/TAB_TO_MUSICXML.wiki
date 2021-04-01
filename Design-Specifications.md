@@ -1,4 +1,4 @@
-This application has been organized through various models, which when put together, completes an instrument. We have done this for a Drum, Guitar, and a Bass, which we will talk about below.
+This application has been organized through various models, which when put together, completes an instrument. We have repeated this procedure for a Drum, Guitar, and a Bass, which will be explained in detail below.
 
 ### Table of Contents
 * [Introduction](#Introduction)
