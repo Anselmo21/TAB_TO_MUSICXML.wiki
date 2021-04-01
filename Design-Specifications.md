@@ -49,7 +49,7 @@ The Runner class is the main class that launches the application. In this class,
 The Controller class is the class where each and every component of the GUI is defined as fields, and the methods in this class handles every action event of the application. An action event is basically any event that occurs by the actions of the user. 
 The GUI has two text boxes, one where the user can paste a tablature if they do not have a file. It is also a place where the user can edit any note or add something in the tablature. The second textbox cannot be edited, and is there for the user to be able to view the generated XML file. The system consists of three buttons: Browse File, Convert, and Save File, which is self explanatory. During these action events, a specific series of actions are implemented. For example, if the browse button is clicked, the file explorer opens up where it allows you to choose a file.
 
-A diagram showing how the GUI is connected with the Parser classes, and the series of events that take place to create the XML file is shown below.
+A diagram showing how the GUI is connected with the Parser classes, and the series of events that take place to create the XML file is shown below. It is a large diagram, which is why I advise the reader to zoom in for the series of events to be visible and easy to read.
 
 ![image](https://user-images.githubusercontent.com/48979024/113232610-7fe80480-926b-11eb-9fd3-46392d8fbd89.png)
  
